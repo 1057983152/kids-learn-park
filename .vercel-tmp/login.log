@@ -1,0 +1,19 @@
+Vercel CLI 54.17.1 (Node.js 22.22.0)
+> 
+  Visit https://vercel.com/oauth/device?user_code=RCLR-JJTX
+
+Waiting for authentication...
+[2K[1A[2K[G
+  Congratulations! You are now signed in.
+
+  To deploy something, run `vercel`.
+
+  💡 To deploy every commit automatically,
+  connect a Git Repository (vercel.link/git (https://vercel.link/git)).
+╭──────────────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│                     Update available! v54.17.1 ≫ v56.1.0                     │
+│   Changelog: https://github.com/vercel/vercel/releases/tag/vercel%4056.1.0   │
+│                   Run `npm i -g vercel@latest` to update.                    │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
